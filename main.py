@@ -7,7 +7,7 @@ from langsmith import traceable
 
 load_dotenv()
 
-@traceable
+
 def main():
     print("Hello from langchain-course!")
     print(os.environ.get("OPENAI_API_KEY"))

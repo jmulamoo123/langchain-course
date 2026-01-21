@@ -74,7 +74,7 @@ def implement_set_api_key(api_key):
     os.environ["GROQ_API_KEY"] = api_key
     print("GROQ_API_KEY is ",os.environ.get("GROQ_API_KEY"))
 
-
+# this is a comment 
 def check_api_key():
     """
     Check if GROQ_API_KEY is set in environment variables.
